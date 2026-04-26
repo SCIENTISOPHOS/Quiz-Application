@@ -1,0 +1,176 @@
+/**
+ * Styles responsifs pour MyIUC QUIZ
+ */
+
+
+/* Tablettes et petits écrans */
+
+@media (max-width: 992px) {
+    /* En-tête */
+    header .container {
+        flex-wrap: wrap;
+    }
+    .logo {
+        margin-bottom: 10px;
+    }
+    nav {
+        order: 3;
+        width: 100%;
+        margin-top: 15px;
+    }
+    nav ul {
+        justify-content: center;
+    }
+    nav ul li {
+        margin: 0 10px;
+    }
+    .auth-buttons {
+        margin-left: auto;
+    }
+    /* Section héro */
+    .hero {
+        padding: 60px 0;
+    }
+    .hero .container {
+        flex-direction: column;
+    }
+    .hero-content {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    /* Sections */
+    section {
+        padding: 40px 0;
+    }
+    .section-title {
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+    }
+    /* Pied de page */
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .footer-logo {
+        text-align: center;
+    }
+    .footer-links {
+        justify-content: space-between;
+    }
+}
+
+
+/* Mobiles */
+
+@media (max-width: 768px) {
+    /* En-tête */
+    header {
+        padding: 10px 0;
+    }
+    .logo h1 {
+        font-size: 1.3rem;
+    }
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    nav ul li {
+        margin: 5px;
+    }
+    .auth-buttons {
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+        margin-top: 10px;
+    }
+    .auth-buttons .btn {
+        margin: 5px;
+    }
+    /* Section héro */
+    .hero {
+        padding: 40px 0;
+    }
+    .hero-content h2 {
+        font-size: 2rem;
+    }
+    /* Catégories et fonctionnalités */
+    .categories-grid,
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    /* CTA */
+    .cta-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+    /* Pied de page */
+    .footer-links {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .footer-links-column {
+        text-align: center;
+    }
+    /* Quiz */
+    .quiz-info {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .quiz-container {
+        padding: 20px;
+    }
+    .question-text {
+        font-size: 1.2rem;
+    }
+    .quiz-navigation {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .quiz-navigation .btn {
+        width: 100%;
+    }
+    /* Résultats */
+    .results-summary {
+        flex-direction: column;
+        text-align: center;
+    }
+    .results-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .results-actions .btn {
+        width: 100%;
+    }
+}
+
+
+/* Très petits écrans */
+
+@media (max-width: 480px) {
+    /* En-tête */
+    .logo img {
+        height: 30px;
+    }
+    .logo h1 {
+        font-size: 1.2rem;
+    }
+    /* Section héro */
+    .hero-content h2 {
+        font-size: 1.8rem;
+    }
+    .hero-content p {
+        font-size: 1rem;
+    }
+    /* Sections */
+    .section-title {
+        font-size: 1.5rem;
+    }
+    /* Formulaires */
+    .form-container {
+        padding: 20px;
+    }
+    .form-header h1 {
+        font-size: 1.5rem;
+    }
+}
